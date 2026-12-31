@@ -1,0 +1,10 @@
+.gradle/
+build/
+out/
+test-output/
+logs/
+reports/
+.idea/
+*.iml
+.DS_Store
+~$*.xlsx
